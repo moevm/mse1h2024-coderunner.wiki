@@ -70,4 +70,4 @@
 ## Метод post_file
  Не реализован
 - HTTP-метод: `POST`
-- Endpoint: `files`
+- Endpoint: `/files`
