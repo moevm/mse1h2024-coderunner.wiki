@@ -61,4 +61,13 @@
 ![image](https://github.com/moevm/mse1h2024-coderunner/assets/31346779/c9a45a49-1b76-4b37-b108-acc0ff74b6db)
 
 
+## Метод get_run_results
+ Не реализован
+- HTTP-метод: `GET`
+- Endpoint: `/runresults/{id}`
 
+
+## Метод post_file
+ Не реализован
+- HTTP-метод: `POST`
+- Endpoint: `files`
